@@ -1,0 +1,164 @@
+
+.app-user-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fa;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ---------------- HEADER ---------------- */
+.app-user-page .au-topbar {
+  background: #111;
+  color: white;
+  padding: 8px 24px;
+  height: 45px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.app-user-page .au-brand-text {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.app-user-page .au-top-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-user-page .au-welcome-user {
+  font-size: 13px;
+  color: #e0e0e0;
+}
+
+.app-user-page .au-btn-ghost {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 4px 12px;
+  font-size: 13px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.app-user-page .au-btn-ghost:hover {
+  background: #7ed957;
+  color: #111;
+}
+
+/* ---------------- MAIN CONTENT ---------------- */
+.app-user-page .au-main {
+  flex: 1;
+  padding: 26px 22px;
+  overflow-y: auto;
+}
+
+.app-user-page .au-title {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 18px;
+  font-weight: 600;
+  color: #111;
+}
+
+/* ---------------- FORM ---------------- */
+.app-user-page .au-form {
+  background: white;
+  max-width: 450px;
+  margin: auto;
+  padding: 20px 18px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  display: grid;
+  gap: 14px;
+}
+
+.app-user-page .au-form label {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #222;
+}
+
+.app-user-page .au-form select,
+.app-user-page .au-form input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: white;
+  font-size: 14px;
+}
+
+.app-user-page .au-submit-btn {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: 0.25s;
+}
+
+.app-user-page .au-submit-btn:hover {
+  background: #256428;
+}
+
+/* ---------------- LOG CARDS ---------------- */
+.app-user-page .au-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  margin-top: 20px;
+}
+
+.app-user-page .au-card {
+  background: white;
+  padding: 16px;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.app-user-page .au-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #222;
+}
+
+.app-user-page .au-appliance {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.app-user-page .au-time {
+  color: #777;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+/* ---------------- FOOTER ---------------- */
+.app-user-page .au-footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  height: 40px;
+  font-size: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.15);
+}

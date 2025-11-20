@@ -1,0 +1,123 @@
+
+
+.contact-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fa;
+  font-family: Poppins, sans-serif;
+  color: #222;
+}
+
+/* ---------- HEADER ---------- */
+.contact-container .contact-header {
+  background: #000000; /* Black header */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.contact-container .brand-title {
+  margin: 0;
+  font-size: 22px;
+}
+
+.contact-container .contact-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.contact-container .contact-nav a {
+  color: white;
+  font-size: 15px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-container .contact-nav a:hover {
+  color: #7ed957;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+.contact-container .contact-content {
+  flex: 1;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.contact-container h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #000000;
+}
+
+.contact-container p {
+  font-size: 17px;
+  color: #444;
+  max-width: 600px;
+  margin: auto;
+  margin-bottom: 25px;
+}
+
+/* ---------- FORM ---------- */
+.contact-container .contact-form {
+  background: white;
+  max-width: 450px;
+  margin: 20px auto;
+  padding: 25px 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-container .contact-form label {
+  text-align: left;
+  font-weight: 600;
+  color: #222;
+}
+
+.contact-container .contact-form input,
+.contact-container .contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background: white;
+}
+
+.contact-container .contact-form input:focus,
+.contact-container .contact-form textarea:focus {
+  outline: none;
+  border-color: #7ed957;
+}
+
+.contact-container .submit-btn {
+  padding: 10px;
+  font-size: 15px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.25s;
+  margin-top: 10px;
+}
+
+.contact-container .submit-btn:hover {
+  background: #256428;
+}
+
+/* ---------- FOOTER ---------- */
+.contact-container .contact-footer {
+  background: #000000;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  margin-top: auto;
+}

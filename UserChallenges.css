@@ -1,0 +1,160 @@
+.user-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fa;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ------------------ HEADER ------------------ */
+.user-layout .topbar {
+  background: #111;
+  color: white;
+  padding: 8px 24px;
+  height: 45px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.user-layout .brand-text {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* right section: username + logout */
+.user-layout .top-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-layout .welcome-user {
+  font-size: 13px;
+  color: #e0e0e0;
+}
+
+/* logout button */
+.user-layout .btn.ghost {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 4px 12px;
+  font-size: 13px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.user-layout .btn.ghost:hover {
+  background: #7ed957;
+  color: #111;
+}
+
+/* ------------------ MAIN CONTENT ------------------ */
+.user-layout .main-content {
+  flex: 1;
+  padding: 26px 20px;
+  overflow-y: auto;
+}
+
+.title {
+  font-size: 24px;
+  margin-bottom: 18px;
+  font-weight: 600;
+  color: #111;
+}
+
+/* ------------------ CHALLENGE GRID ------------------ */
+.challenge-grid {
+  display: grid;
+  gap: 18px; /* reduced spacing */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* smaller boxes */
+}
+
+/* ------------------ CHALLENGE CARD ------------------ */
+.challenge-card {
+  background: white;
+  border-radius: 10px;
+  padding: 14px; /* smaller box */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: 0.25s ease;
+}
+
+.challenge-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.challenge-card.done {
+  border-left: 6px solid #4caf50;
+  opacity: 0.9;
+}
+
+.challenge-card h3 {
+  font-size: 17px; /* smaller heading */
+  font-weight: 600;
+  color: #111;
+}
+
+.desc {
+  margin: 8px 0;
+  font-size: 14px; /* smaller text */
+  color: #444;
+}
+
+/* ------------------ META INFO ------------------ */
+.meta {
+  margin-top: 8px;
+  line-height: 1.5;
+  color: #333;
+  font-size: 14px;
+}
+
+/* ------------------ COMPLETE BUTTON ------------------ */
+.btn.complete {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 6px 14px; /* smaller button */
+  margin-top: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px; /* smaller text */
+  transition: 0.25s;
+}
+
+.btn.complete:hover {
+  background: #256428;
+}
+
+/* ------------------ COMPLETED LABEL ------------------ */
+.completed-label {
+  margin-top: 10px;
+  padding: 7px;
+  background: #4caf50;
+  color: white;
+  font-weight: 600;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 13px; /* smaller label */
+}
+
+/* ------------------ FOOTER ------------------ */
+.user-layout .footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  height: 40px; /* smaller footer */
+  font-size: 12px; /* smaller text */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.15);
+}

@@ -1,0 +1,109 @@
+
+.food-admin-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fa;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ---------------- HEADER ---------------- */
+.food-admin-page .fa-topbar {
+  background: #111;
+  color: white;
+  padding: 10px 26px;
+  height: 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+}
+
+.food-admin-page .fa-brand-text {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.food-admin-page .fa-btn-ghost {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.food-admin-page .fa-btn-ghost:hover {
+  background: #ff7675;
+  color: #111;
+}
+
+/* ---------------- MAIN CONTENT ---------------- */
+.food-admin-page .fa-main {
+  flex: 1;
+  padding: 26px 22px;
+  overflow-y: auto;
+}
+
+.food-admin-page .fa-title {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #111;
+}
+
+.food-admin-page .fa-loading {
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+}
+
+/* ---------------- CARDS ---------------- */
+.food-admin-page .fa-grid-cards {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.food-admin-page .fa-card {
+  background: white;
+  padding: 18px;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.food-admin-page .fa-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #222;
+}
+
+.food-admin-page .fa-username {
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 17px;
+}
+
+.food-admin-page .fa-time {
+  color: #777;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+/* ---------------- FOOTER ---------------- */
+.food-admin-page .fa-footer {
+  background: #111;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  font-size: 12px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.15);
+}

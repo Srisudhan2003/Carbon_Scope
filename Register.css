@@ -1,0 +1,143 @@
+
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  background: #f5f7fa;
+  color: #222;
+}
+
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* =============================
+   HEADER
+============================= */
+.header {
+  background: #000000;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+}
+
+.nav-links span {
+  cursor: pointer;
+  font-size: 15px;
+  color: white;
+  transition: 0.3s;
+}
+
+.nav-links span:hover {
+  color: #7ed957; /* Green hover effect */
+}
+
+/* =============================
+   REGISTER SECTION
+============================= */
+.register-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Register Card */
+.register-card {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+/* Title */
+.register-title {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+/* Label */
+.register-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Input */
+.register-input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.register-input:focus {
+  border-color: #7ed957;
+  box-shadow: 0 0 4px rgba(126, 217, 87, 0.4);
+}
+
+/* Register Button */
+.register-btn {
+  width: 100%;
+  padding: 12px;
+  background: #000000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  background: #333;
+}
+
+/* Back Button */
+.register-back {
+  width: 100%;
+  margin-top: 12px;
+  background: transparent;
+  color: #2563eb;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: center;
+  text-decoration: underline;
+}
+
+/* =============================
+   FOOTER
+============================= */
+.footer {
+  background: #000000;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+}

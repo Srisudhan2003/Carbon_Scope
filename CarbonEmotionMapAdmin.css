@@ -1,0 +1,108 @@
+
+
+.emotion-admin-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fa;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ---------- HEADER ---------- */
+.emotion-admin-page .emotion-topbar {
+  background: #111;
+  color: white;
+  height: 50px;
+  padding: 8px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.emotion-admin-page .brand-text {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.emotion-admin-page .top-right {
+  display: flex;
+  gap: 12px;
+}
+
+.emotion-admin-page .btn.ghost {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 5px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.emotion-admin-page .btn.ghost:hover {
+  background: white;
+  color: #111;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+.emotion-admin-page .main-content {
+  flex: 1;
+  padding: 30px 24px;
+}
+
+.emotion-admin-page .title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #111;
+}
+
+/* ---------- CARD ---------- */
+.emotion-admin-page .admin-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  margin-bottom: 28px;
+}
+
+/* ---------- TABLE ---------- */
+.emotion-admin-page .table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.emotion-admin-page .table th {
+  background: #111;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+.emotion-admin-page .table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  background: white;
+}
+
+.emotion-admin-page .table tr:hover td {
+  background: #f1f1f1;
+}
+
+/* ---------- FOOTER ---------- */
+.emotion-admin-page .footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  height: 40px;
+  padding: 8px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+}

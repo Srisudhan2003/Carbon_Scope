@@ -1,0 +1,114 @@
+.leaderboard-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fa;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ---------- HEADER ---------- */
+.leader-header {
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 24px;
+  height: 50px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.leader-header .brand-text {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.leader-header .top-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Logout button */
+.leader-header .btn.ghost {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 6px 18px;
+  font-size: 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.leader-header .btn.ghost:hover {
+  background: #7ed957;
+  color: #111;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+.leader-main {
+  flex: 1;
+  padding: 30px 22px;
+}
+
+.leader-main .title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 22px;
+}
+
+/* ---------- CARD ---------- */
+.leader-card {
+  background: white;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  margin-bottom: 28px;
+}
+
+/* ---------- TABLE ---------- */
+.leader-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.leader-table th {
+  background: #111;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+.leader-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  background: white;
+}
+
+.leader-table tr:hover td {
+  background: #f3f3f3;
+}
+
+.leader-table td:first-child {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* ---------- FOOTER ---------- */
+.leader-footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 13px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

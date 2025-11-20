@@ -1,0 +1,156 @@
+.food-user-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fa;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ---------------- HEADER ---------------- */
+.food-user-page .fc-topbar {
+  background: #111;
+  color: white;
+  padding: 8px 24px;
+  height: 45px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.food-user-page .fc-brand-text {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.food-user-page .fc-top-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.food-user-page .fc-welcome-user {
+  font-size: 13px;
+  color: #e0e0e0;
+}
+
+.food-user-page .fc-btn-ghost {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 4px 12px;
+  font-size: 13px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.food-user-page .fc-btn-ghost:hover {
+  background: #7ed957;
+  color: #111;
+}
+
+/* ---------------- MAIN CONTENT ---------------- */
+.food-user-page .fc-main {
+  flex: 1;
+  padding: 26px 22px;
+  overflow-y: auto;
+}
+
+.food-user-page .page-title {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 18px;
+  font-weight: 600;
+  color: #111;
+}
+
+/* ---------------- FORM CARD ---------------- */
+.food-user-page .form-container {
+  background: white;
+  max-width: 450px;
+  margin: auto;
+  padding: 20px 18px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  display: grid;
+  gap: 14px;
+}
+
+.food-user-page .form-container label {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #222;
+}
+
+.food-user-page .select-box,
+.food-user-page .input-box {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: white;
+  font-size: 14px;
+}
+
+.food-user-page .submit-btn {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: 0.25s;
+}
+
+.food-user-page .submit-btn:hover {
+  background: #256428;
+}
+
+/* ---------------- LOG CARDS ---------------- */
+.food-user-page .grid-cards {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  margin-top: 20px;
+}
+
+.food-user-page .card {
+  background: white;
+  padding: 16px;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.food-user-page .card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #222;
+}
+
+.food-user-page .timestamp {
+  color: #777;
+  font-size: 12px;
+}
+
+/* ---------------- FOOTER ---------------- */
+.food-user-page .fc-footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  height: 40px;
+  font-size: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.15);
+}

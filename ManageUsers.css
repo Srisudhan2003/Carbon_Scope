@@ -1,0 +1,146 @@
+
+
+.manage-users-page {
+  min-height: 100vh;
+  background: #f5f7fa;
+  display: flex;
+  flex-direction: column;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ---------- HEADER ---------- */
+.manage-header {
+  background: #111;
+  color: white;
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 24px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.manage-header .brand-text {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.manage-header .top-right .btn.ghost {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 5px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.manage-header .btn.ghost:hover {
+  background: white;
+  color: #111;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+.manage-main {
+  flex: 1;
+  padding: 32px 24px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+/* ---------- CARDS ---------- */
+.manage-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  margin-bottom: 26px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transition: 0.25s;
+}
+
+.manage-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.manage-card h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+/* ---------- TABLE ---------- */
+.manage-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.manage-table th {
+  background: #111;
+  color: white;
+  text-align: left;
+  padding: 10px;
+}
+
+.manage-table td {
+  padding: 10px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.manage-table tr:hover td {
+  background: #f3f3f3;
+}
+
+.approved-text {
+  color: green;
+  font-weight: 600;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn.success {
+  background: #2e7d32;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  border: none;
+}
+
+.btn.success:hover {
+  background: #256428;
+}
+
+.btn.danger {
+  background: #c62828;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  border: none;
+}
+
+.btn.danger:hover {
+  background: #a71d1d;
+}
+
+/* ---------- FOOTER ---------- */
+.manage-footer {
+  background: #111;
+  color: white;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  padding: 6px 0;
+}
